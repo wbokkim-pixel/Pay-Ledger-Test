@@ -1,0 +1,8 @@
+{
+  "name": "급여정산 Pro",
+  "description": "직원 명부 엑셀 업로드만으로 일할 급여, 4대보험, 근로소득세, 실수령액을 자동 산출하고 급여대장 다운로드 및 개별 명세서 출력까지 한 번에 처리하는 기업 경리·인사 자동 급여 계산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
